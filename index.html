@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="icon" href="./img/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>RECIPE PAGE</title>
+  </head>
+  <body>
+    <header>
+      <!-- The navigation Bar -->
+      <hr />
+      <div class="flex items-center justify-between p-4 lg:ml-10"> 
+        <div class="flex items-center gap-2">
+          <img src="./img/lucide-chef-hat.png" class="w-6" alt="hat" />
+          <h1 class="text-2xl font-semibold">RecipeBook</h1>
+        </div>
+        <nav class="hidden lg:flex lg:gap-6">
+          <a href="#">Recipes</a>
+          <a href="#">Collections</a>
+          <a href="#">Community</a>
+          <a href="#">About</a>
+        </nav>
+        <div class="hidden lg:flex lg:gap-5 lg:mr-10">
+          <button>Sign In</button>
+          <button
+            class="lg:border lg:p-3 lg:text-white lg:bg-black lg:rounded-xl"
+          >
+            Get Started
+          </button>
+        </div>
+        <!-- Hamburger -->
+        <div class="block text-2xl lg:hidden">
+          <i class="fa-sharp fa-solid fa-bars"></i>
+        </div>
+      </div>
+      <hr />
+    </header>
+
+    <!-- The Body -->
+    <main>
+      <section>
+        <div class="p-10 lg:px-20 lg:grid lg:grid-cols-2 lg:m-auto">
+          <div>
+            <p
+              class="border-gray-300 rounded-2xl w-fit p-1.5 bg-gray-300 text-sm"
+            >
+              10,000+ Recipes & Growing
+            </p>
+            <h1 class="text-5xl font-semibold mt-5 leading-tight lg:text-6xl">
+              Your Culinary Journey Starts Here
+            </h1>
+            <p class="mt-6 text-gray-700 md:text-base mb-6">
+              Explore a world of flavors with our curated collection of recipes.
+              From quick weeknight dinners to impressive gourmet creations, find
+              inspiration for every occasion.
+            </p>
+            <button class="border py-3 px-2 rounded-lg bg-black text-white">
+              Explore Recipes
+            </button>
+            <button
+              class="border-gray-300 py-3 px-4 rounded-lg ml-4 bg-gray-300"
+            >
+              Watch Video
+            </button>
+            <!-- Views and Ratings -->
+            <div class="flex gap-6 mt-5 md:text-center">
+              <div>
+                <p class="text-2xl font-semibold">10k+</p>
+                <p class="text-sm text-gray-400">Recipes</p>
+              </div>
+
+              <div>
+                <p class="text-2xl font-semibold">50k+</p>
+                <p class="text-sm text-gray-400">Home Cooks</p>
+              </div>
+
+              <div>
+                <p class="text-2xl font-semibold">
+                  4.9<i class="fa-solid fa-star text-sm"></i>
+                </p>
+
+                <p class="text-sm text-gray-400">Average Rating</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Images -->
+          <div class="flex gap-3 object-cover md:ml-20">
+            <div>
+              <img
+                src="./img/images1.png"
+                alt="food"
+                class="rounded-2xl mt-5 md:ml-8"
+              />
+              <img
+                src="./img/images3.jpg"
+                alt="vegetables"
+                class="rounded-2xl mt-5"
+              />
+            </div>
+
+            <div>
+              <img
+                src="./img/images2.png"
+                alt="chef"
+                class="rounded-2xl mt-5"
+              />
+
+              <img
+                src="./img/images4.png"
+                alt="cooking"
+                class="rounded-2xl mt-5 md:w-52"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Second Section -->
+      <section>
+        <div class="bg-gray-300 p-6">
+          <h2 class="text-4xl font-semibold text-center">
+            Everything You Need to Cook Better
+          </h2>
+          <p class="text-center mt-3">
+            Powerful features designed to make cooking easier, more enjoyable,
+            and delicious every time.
+          </p>
+
+          <!-- Features -->
+          <div class="mt-6 lg:grid lg:grid-cols-3 lg:gap-6">
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Curated Recipes</h2>
+              <p class="text-gray-700">
+                Discover thousands of handpicked recipes from professional chefs
+                and home cooks around the world.
+              </p>
+            </div>
+
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Smart Search</h2>
+              <p class="text-gray-700">
+                Find recipes by ingredients, dietary preferences, cuisine type,
+                or cooking time with our intelligent search.
+              </p>
+            </div>
+
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Save Favorites</h2>
+              <p class="text-gray-700">
+                Keep all your favorite recipes organized in personalized
+                collections for easy access anytime.
+              </p>
+            </div>
+
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Step-by-Step</h2>
+              <p class="text-gray-700">
+                Follow detailed instructions with cooking times, prep tips, and
+                nutritional information for every recipe.
+              </p>
+            </div>
+
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <i class="fa-solid fa-user-group"></i>
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Community</h2>
+              <p class="text-gray-700">
+                Share your culinary creations, rate recipes, and connect with
+                food enthusiasts worldwide
+              </p>
+            </div>
+
+            <div class="border-white p-6 bg-white rounded-md mt-6">
+              <div class="text-4xl mb-3">
+                <img src="./img/lucide-chef-hat.png" width="30" alt="hat" />
+              </div>
+              <h2 class="text-xl font-semibold mb-2">Expert Tips</h2>
+              <p class="text-gray-700">
+                Learn techniques and tricks from professional chefs to elevate
+                your cooking skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sign Up -->
+      <section>
+        <div class="bg-white p-6 mt-6 text-white">
+          <div
+            class="bg-amber-500 text-center p-5 rounded-2xl md:m-auto md:w-2xl md:flex md:flex-col md:justify-center md:items-center lg:m-auto"
+          >
+            <h2 class="text-4xl font-semibold mb-5">Ready to Start Cooking?</h2>
+            <p class="mb-4">
+              Join thousands of home cooks discovering new recipes every day.
+              Create your free account and unlock unlimited access to our entire
+              recipe collection.
+            </p>
+            <div
+              class="flex flex-col text-center items-center md:justify-center lg:flex-row lg:gap-11"
+            >
+              <button
+                class="border-white bg-white text-amber-500 p-3 rounded-md w-fit"
+              >
+                Create Free Account
+              </button>
+              <button
+                class="border-white bg-amber-400 py-3 px-7 mt-3 rounded-md w-fit lg:mt-0"
+              >
+                Browse Recipes
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <hr class="text-gray-400 mt-8" />
+      <div class="mt-3 p-4 grid grid-cols-1 gap-6 lg:grid-cols-4">
+        <div>
+          <div class="flex gap-2">
+            <img src="./img/lucide-chef-hat.png" class="w-6" alt="chef hat" />
+            <p class="font-semibold">RecipeBook</p>
+          </div>
+          <p class="mt-4 text-sm text-gray-500">
+            Your trusted companion for culinary adventures and delicious
+            discoveries.
+          </p>
+        </div>
+        <div class="flex flex-col gap-2 text-sm text-gray-500">
+          <p class="font-semibold text-base text-black">Explore</p>
+          <a href="#" class="hover:text-black">All Recipes</a>
+          <a href="#" class="hover:text-black">By Cuisine</a>
+          <a href="#" class="hover:text-black">By Meal Type</a>
+          <a href="#" class="hover:text-black">Seasonal</a>
+        </div>
+
+        <div class="flex flex-col gap-2 text-sm text-gray-500">
+          <p class="font-semibold text-base text-black">Community</p>
+          <a href="#" class="hover:text-black">Share Recipes</a>
+          <a href="#" class="hover:text-black">Blog</a>
+          <a href="#" class="hover:text-black">Events</a>
+          <a href="#" class="hover:text-black">Newsletter</a>
+        </div>
+        <div class="flex flex-col gap-2 text-sm text-gray-500">
+          <p class="font-semibold text-base text-black">Support</p>
+          <a href="#" class="hover:text-black">Help Center</a>
+          <a href="#" class="hover:text-black">Contact Us</a>
+          <a href="#" class="hover:text-black">Privacy Policy</a>
+          <a href="#" class="hover:text-black">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
